@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-text-search-mcp"
+version = "0.1.0"
+description = "A local MCP server for reading and searching PDF text"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.12,<2", "pymupdf>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build>=1", "twine>=6"]
+
+[project.scripts]
+pdf-mcp-server = "pdf_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["pdf_mcp_server"]
