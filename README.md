@@ -1,5 +1,7 @@
 # pdf-mcp-server
 
+[![Glama MCP server](https://glama.ai/mcp/servers/karthikvairavan16/pdf-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/karthikvairavan16/pdf-mcp-server)
+
 A local MCP server for reading and searching PDFs. It uses PyMuPDF for text extraction and the [official MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) for stdio transport.
 
 - `read_pdf(file_path: str) -> str` returns selectable text from every page as Markdown with numbered page headings and paragraph breaks.
